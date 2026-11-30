@@ -2,6 +2,8 @@
 # Govid 🎮
 Powered by **Cnidaria**
 
+> **PLAY ONLINE. MEET OFFLINE.** All work here follows the founder's [constitution](docs/CNIDARIA-CONSTITUTION.md). See [`AGENTS.md`](AGENTS.md) for how it applies to this app.
+
 Govid is a SwiftUI prototype game where you toss your iPhone (safely!) and the app uses Core Motion to classify the toss as **Caught** or **Crashed**.  
 It tracks height, spin, drift, and catch quality to generate a score.
 
